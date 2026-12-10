@@ -1,7 +1,7 @@
 # Kranthi_AI_For_Business_Portfolio
 Applied Al for Business Learning Portfolio - Hands-On Projects
 Applied Al Solutions for Business and Technology<br>
-Your Name<br>
+Kranthi<br>
 Reflection section<br>
 Learnings:<br>
 
